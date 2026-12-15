@@ -1,0 +1,80 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Thibault CHABIN": {
+      "orcid": "0000-0002-2697-9208"
+    },
+    "Damien Gabriel": {},
+    "Emmanuel Haffen": {},
+    "Thierry Moulin": {},
+    "Lionel Pazart": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.12936800.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0244820",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001668",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001668",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Are the new mobile wireless EEG headsets reliable for the evaluation of musical pleasure?",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "13.38 GB (16 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A BIDS-formatted derivative subset of an EEG study evaluating whether mobile wireless EEG headsets are reliable for assessing musical pleasure. It contains 15 EGI 257-channel recordings from 14 participants who listened to eight 90-second music excerpts separated by 30-second pauses and rated their pleasure. Recordings were converted from MFF to BrainVision at 1000 Hz with no additional filtering or resampling.",
+  "methods_description": "Participants listened to eight 90-second musical excerpts with 30-second pauses and reported pleasure. EEG was recorded with an EGI system (256 scalp channels plus vertex reference) at 1000 Hz with a 1 Hz high-pass filter applied during acquisition. MFF files were converted to BrainVision with MNE-BIDS, with no further filtering, resampling, ICA, or epoch rejection.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Music",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
+    },
+    {
+      "term": "musical pleasure"
+    },
+    {
+      "term": "mobile wireless EEG"
+    },
+    {
+      "term": "high-density EEG"
+    },
+    {
+      "term": "EGI"
+    }
+  ],
+  "source_hash": "b72e55525880dafb1a66df80d075826e08c38cb3808322a2c52671b9be91710b"
+}
