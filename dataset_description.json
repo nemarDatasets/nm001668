@@ -1,0 +1,38 @@
+{
+  "Name": "Are the new mobile wireless EEG headsets reliable for the evaluation of musical pleasure?",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "EGI Netstation",
+      "Version": "5.4",
+      "Description": "Source acquisition with 1 Hz high-pass filtering as reported in the source paper"
+    },
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "Description": "EGI MFF to BrainVision conversion; header anonymization; no additional temporal filtering or resampling"
+    }
+  ],
+  "Authors": [
+    "Thibault CHABIN",
+    "Damien Gabriel",
+    "Emmanuel Haffen",
+    "Thierry Moulin",
+    "Lionel Pazart"
+  ],
+  "License": "CC-BY-4.0",
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.12936800.v1",
+      "URL": "https://figshare.com/articles/dataset/Are_the_new_mobile_wireless_EEG_headsets_reliable_for_the_evaluation_of_musical_pleasure_/12936800/1"
+    }
+  ],
+  "EthicsApprovals": [
+    "The study was approved by an independent ethics committee (CPP Ouest V–Rennes; n° 2018-A01653-52)"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0244820"
+  ],
+  "Version": "1.0.0"
+}

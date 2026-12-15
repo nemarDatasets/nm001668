@@ -1,0 +1,64 @@
+{
+  "onset": {
+    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "The event onset time in number of sampling points.First sample is 0."
+  },
+  "value": {
+    "Description": "The event code (also known as trigger code or event ID) associated with the event."
+  },
+  "trial_type": {
+    "Description": "Original MFF annotation code; condition meaning not documented in deposited metadata"
+  },
+  "label": {
+    "Description": "Additional metadata stored in raw.annotations.extras."
+  },
+  "desc": {
+    "Description": "Additional metadata stored in raw.annotations.extras."
+  },
+  "event_key_age_": {
+    "Description": "Additional metadata stored in raw.annotations.extras."
+  },
+  "event_key_exp_": {
+    "Description": "Additional metadata stored in raw.annotations.extras."
+  },
+  "event_key_hand": {
+    "Description": "Additional metadata stored in raw.annotations.extras."
+  },
+  "event_key_sex_": {
+    "Description": "Additional metadata stored in raw.annotations.extras."
+  },
+  "event_key_subj": {
+    "Description": "Additional metadata stored in raw.annotations.extras."
+  },
+  "event_key_#cel": {
+    "Description": "Additional metadata stored in raw.annotations.extras."
+  },
+  "event_key_cel#": {
+    "Description": "Additional metadata stored in raw.annotations.extras."
+  },
+  "event_key_#obs": {
+    "Description": "Additional metadata stored in raw.annotations.extras."
+  },
+  "event_key_#spc": {
+    "Description": "Additional metadata stored in raw.annotations.extras."
+  },
+  "event_key_obs#": {
+    "Description": "Additional metadata stored in raw.annotations.extras."
+  },
+  "event_key_pos#": {
+    "Description": "Additional metadata stored in raw.annotations.extras."
+  },
+  "event_key_argu": {
+    "Description": "Additional metadata stored in raw.annotations.extras."
+  },
+  "event_key_rsp+": {
+    "Description": "Additional metadata stored in raw.annotations.extras."
+  }
+}

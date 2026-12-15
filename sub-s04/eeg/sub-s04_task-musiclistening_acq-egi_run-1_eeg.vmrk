@@ -1,0 +1,62 @@
+Brain Vision Data Exchange Marker File, Version 1.0
+; Exported using pybv 0.8.1
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-s04_task-musiclistening_acq-egi_run-1_eeg.eeg
+
+[Marker Infos]
+; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
+;             <Size in data points>, <Channel number (0 = marker is related to all channels)>
+;             <Date (YYYYMMDDhhmmssuuuuuu)>
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in type or description text are coded as "\1".
+Mk1=Stimulus,S  4,263,1,0
+Mk2=Stimulus,S  2,468,1,0
+Mk3=Stimulus,S  2,470,1,0
+Mk4=Stimulus,S  1,1567,1,0
+Mk5=Stimulus,S  6,2309,1,0
+Mk6=Stimulus,S  3,2363,1,0
+Mk7=Stimulus,S  5,32405,1,0
+Mk8=Stimulus,S  7,37457,1,0
+Mk9=Stimulus,S  9,108369,1,0
+Mk10=Stimulus,S  6,122516,1,0
+Mk11=Stimulus,S  3,122536,1,0
+Mk12=Stimulus,S  5,152540,1,0
+Mk13=Stimulus,S  7,157832,1,0
+Mk14=Stimulus,S  9,198755,1,0
+Mk15=Stimulus,S  8,215800,1,0
+Mk16=Stimulus,S  6,242691,1,0
+Mk17=Stimulus,S  3,242709,1,0
+Mk18=Stimulus,S  5,272713,1,0
+Mk19=Stimulus,S  7,276008,1,0
+Mk20=Stimulus,S  8,310240,1,0
+Mk21=Stimulus,S  8,341264,1,0
+Mk22=Stimulus,S  6,362816,1,0
+Mk23=Stimulus,S  3,362832,1,0
+Mk24=Stimulus,S  5,392836,1,0
+Mk25=Stimulus,S  9,396783,1,0
+Mk26=Stimulus,S  8,405119,1,0
+Mk27=Stimulus,S  8,452735,1,0
+Mk28=Stimulus,S  8,476495,1,0
+Mk29=Stimulus,S  9,476887,1,0
+Mk30=Stimulus,S  6,482978,1,0
+Mk31=Stimulus,S  3,483006,1,0
+Mk32=Stimulus,S  5,513009,1,0
+Mk33=Stimulus,S  7,515311,1,0
+Mk34=Stimulus,S  9,521607,1,0
+Mk35=Stimulus,S  8,527503,1,0
+Mk36=Stimulus,S  8,551583,1,0
+Mk37=Stimulus,S  8,561231,1,0
+Mk38=Stimulus,S  8,584375,1,0
+Mk39=Stimulus,S  8,590591,1,0
+Mk40=Stimulus,S  8,598535,1,0
+Mk41=Stimulus,S  6,603136,1,0
+Mk42=Stimulus,S  3,603162,1,0
+Mk43=Stimulus,S  5,633166,1,0
+Mk44=Stimulus,S  7,637934,1,0
+Mk45=Stimulus,S  9,642398,1,0
+Mk46=Stimulus,S  8,657126,1,0
+Mk47=Stimulus,S  8,690960,1,0
+Mk48=Stimulus,S  8,714351,1,0
+Mk49=Stimulus,S  8,719598,1,0

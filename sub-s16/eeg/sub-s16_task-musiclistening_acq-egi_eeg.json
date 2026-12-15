@@ -1,0 +1,24 @@
+{
+  "TaskName": "Music listening",
+  "Manufacturer": "EGI",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 997.535,
+  "RecordingType": "continuous",
+  "EEGReference": "Cz (vertex), as described in the source paper",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 257,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "HardwareFilters": {
+    "Highpass": {
+      "CutoffFrequency": 1,
+      "Description": "Applied during acquisition according to the source paper"
+    }
+  }
+}
