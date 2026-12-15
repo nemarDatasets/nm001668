@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Are the new mobile wireless EEG headsets reliable for the evaluation of musical pleasure?",
-  "description": "A BIDS-formatted derivative subset of a study comparing mobile wireless EEG headsets with a research-grade EGI system for evaluating musical pleasure. It contains 15 EGI 257-channel recordings from 14 participants who listened to eight 90-second music excerpts with 30-second pauses and rated their pleasure. The recordings were converted from MFF to BrainVision with no additional filtering, resampling, ICA or epoch rejection.",
-  "methods_description": "Participants listened to eight 90-second musical excerpts separated by 30-second pauses and reported their pleasure. EEG was recorded with an EGI system (256 scalp channels plus vertex reference) at 1000 Hz, with a 1 Hz high-pass filter applied during acquisition. MFF files were converted to BrainVision format with MNE-BIDS, with MFF annotations retained and stimulus channels represented as events.",
+  "description": "A BIDS-formatted derivative subset of a study comparing mobile wireless EEG headsets with a research-grade EGI system for evaluating musical pleasure. It contains 15 EGI 256-channel recordings from 14 participants who listened to 90-second music excerpts and rated their pleasure. Recordings were converted from MFF to BrainVision with no additional filtering or resampling beyond the 1 Hz high-pass applied at acquisition.",
+  "methods_description": "Participants listened to eight 90-second music excerpts separated by 30-second pauses and reported their pleasure. EEG was recorded with a 256-channel EGI system at 1000 Hz with a 1 Hz high-pass filter applied during acquisition. MFF files were converted to BrainVision using MNE-BIDS, with no added temporal filtering, resampling, ICA or epoch rejection.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -29,12 +29,13 @@
       "term": "wireless EEG headsets"
     },
     {
-      "term": "high-density EEG"
-    },
-    {
       "term": "Emotions",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
+    },
+    {
+      "term": "high-density EEG"
     }
   ],
   "related_identifiers": [
@@ -74,7 +75,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "590c27b69481fac2a53068601790539017d2581a539a414b8572906834987fe8"
+  "source_hash": "a6b79c4b5daa957c771dbe2cbf1ecfba795549da1893dc1e1c2b0ed5bc38d9ab"
 }
