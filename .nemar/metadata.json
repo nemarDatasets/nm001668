@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Are the new mobile wireless EEG headsets reliable for the evaluation of musical pleasure?",
+  "description": "A BIDS-formatted derivative subset of a study comparing mobile wireless EEG headsets with a research-grade EGI system for evaluating musical pleasure. It contains 15 EGI 257-channel recordings from 14 participants who listened to eight 90-second music excerpts with 30-second pauses and rated their pleasure. The recordings were converted from MFF to BrainVision with no additional filtering, resampling, ICA or epoch rejection.",
+  "methods_description": "Participants listened to eight 90-second musical excerpts separated by 30-second pauses and reported their pleasure. EEG was recorded with an EGI system (256 scalp channels plus vertex reference) at 1000 Hz, with a 1 Hz high-pass filter applied during acquisition. MFF files were converted to BrainVision format with MNE-BIDS, with MFF annotations retained and stimulus channels represented as events.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Thibault CHABIN": {
       "orcid": "0000-0002-2697-9208"
@@ -10,6 +15,28 @@
     "Thierry Moulin": {},
     "Lionel Pazart": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "music"
+    },
+    {
+      "term": "musical pleasure"
+    },
+    {
+      "term": "wireless EEG headsets"
+    },
+    {
+      "term": "high-density EEG"
+    },
+    {
+      "term": "Emotions",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.12936800.v1",
@@ -32,14 +59,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Are the new mobile wireless EEG headsets reliable for the evaluation of musical pleasure?",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "13.38 GB (16 files)"
   ],
@@ -52,29 +76,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "A BIDS-formatted derivative subset of an EEG study evaluating whether mobile wireless EEG headsets are reliable for assessing musical pleasure. It contains 15 EGI 257-channel recordings from 14 participants who listened to eight 90-second music excerpts separated by 30-second pauses and rated their pleasure. Recordings were converted from MFF to BrainVision at 1000 Hz with no additional filtering or resampling.",
-  "methods_description": "Participants listened to eight 90-second musical excerpts with 30-second pauses and reported pleasure. EEG was recorded with an EGI system (256 scalp channels plus vertex reference) at 1000 Hz with a 1 Hz high-pass filter applied during acquisition. MFF files were converted to BrainVision with MNE-BIDS, with no further filtering, resampling, ICA, or epoch rejection.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Music",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
-    },
-    {
-      "term": "musical pleasure"
-    },
-    {
-      "term": "mobile wireless EEG"
-    },
-    {
-      "term": "high-density EEG"
-    },
-    {
-      "term": "EGI"
-    }
-  ],
-  "source_hash": "b72e55525880dafb1a66df80d075826e08c38cb3808322a2c52671b9be91710b"
+  "source_hash": "590c27b69481fac2a53068601790539017d2581a539a414b8572906834987fe8"
 }
