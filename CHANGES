@@ -1,2 +1,5 @@
+1.0.1 2026-12-15
+  - Correct per-channel acquisition filter metadata from the source paper: 1 Hz high-pass; unspecified low-pass is n/a. Recording data are unchanged.
+
 1.0.0 2026-12-15
   - Initial EGI-only BrainVision conversion from 10.6084/m9.figshare.12936800.v1; Cartool EPH exports omitted.
